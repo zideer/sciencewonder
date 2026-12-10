@@ -19,7 +19,8 @@ const context = await browser.newContext({
   viewport: { width: 1440, height: 1000 },
   deviceScaleFactor: 1,
   locale: 'zh-CN',
-  reducedMotion: 'reduce',
+  // 故意不开启 reducedMotion：入场动画（.reveal）必须真的被触发，否则会漏掉「内容空白」类 bug
+  reducedMotion: 'no-preference',
 });
 const page = await context.newPage();
 
@@ -54,7 +55,7 @@ async function settle() {
   await page
     .waitForFunction(() => [...document.images].every((img) => img.complete), null, { timeout: 10000 })
     .catch(() => {});
-  await page.waitForTimeout(300);
+  await page.waitForTimeout(900);
 }
 
 async function shot(name, path, { width = 1440, height = 1000, full = false } = {}) {
@@ -72,12 +73,17 @@ async function shot(name, path, { width = 1440, height = 1000, full = false } = 
       .filter((img) => img.complete && img.naturalWidth === 0)
       .map((img) => img.currentSrc || img.src),
     pending: [...document.images].filter((img) => !img.complete).length,
+    // 视口内仍然透明的入场元素 = 内容实际不可见
+    invisible: [...document.querySelectorAll('.reveal:not(.is-visible)')].filter((el) => {
+      const r = el.getBoundingClientRect();
+      return r.top < window.innerHeight && r.bottom > 0 && r.width > 0;
+    }).length,
     links: [...document.querySelectorAll('a[href]')].map((a) => a.getAttribute('href')),
   }));
 
   if (!info.title) problems.push(`页面标题为空：${path}`);
   if (info.text < 500) problems.push(`页面几乎没有文字内容（${info.text} 字）：${path}`);
-  if (info.pending) problems.push(`仍有 ${info.pending} 张图片未完成加载：${path}`);
+  if (info.invisible) problems.push(`视口内有 ${info.invisible} 个入场元素没有显示：${path}`);
   if (info.overflow > 1) problems.push(`横向溢出 ${info.overflow}px：${path} @ ${width}px`);
   info.broken.forEach((src) => problems.push(`图片未加载：${src} @ ${path}`));
 

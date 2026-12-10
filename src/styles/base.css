@@ -404,10 +404,15 @@ code, kbd, samp {
   to { background-position: 200% 0; }
 }
 
+/* 入场动画是「渐进增强」：只有在 JS 确认可用（html.js-motion）时才隐藏，
+   否则内容默认可见，绝不会因为脚本问题变成空白。 */
 .reveal {
+  transition: opacity 700ms var(--ease-out), transform 700ms var(--ease-out);
+}
+
+html.js-motion .reveal:not(.is-visible) {
   opacity: 0;
   transform: translateY(18px);
-  transition: opacity 700ms var(--ease-out), transform 700ms var(--ease-out);
 }
 
 .reveal.is-visible {
@@ -416,5 +421,10 @@ code, kbd, samp {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .reveal { opacity: 1; transform: none; }
+  html.js-motion .reveal,
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
 }

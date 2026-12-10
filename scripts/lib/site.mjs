@@ -323,6 +323,7 @@ export function layout(o) {
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/assets/images/brand/logo.svg">
   <meta name="sw-base" content="${BASE}">
+    <script>document.documentElement.classList.add('js');if('IntersectionObserver' in window&&!window.matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentElement.classList.add('js-motion')}</script>
   <link rel="stylesheet" href="/src/styles/main.css">
   ${jsonLd}
 </head>

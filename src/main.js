@@ -311,9 +311,46 @@ function paintAllProgress() {
   });
 }
 
+/* ---------------- 滚动入场（渐进增强） ---------------- */
+
+function initReveal() {
+  const items = qsa('.reveal');
+  if (!items.length) return;
+
+  const show = (el) => el.classList.add('is-visible');
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // 不支持或用户要求减少动画时，直接全部显示
+  if (reduce || !('IntersectionObserver' in window)) {
+    items.forEach(show);
+    return;
+  }
+
+  const io = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (!entry.isIntersecting) return;
+        show(entry.target);
+        io.unobserve(entry.target);
+      });
+    },
+    { rootMargin: '0px 0px -6% 0px', threshold: 0.05 }
+  );
+  items.forEach((el) => io.observe(el));
+
+  // 兜底：首屏里还没显示的元素，1.5 秒后强制显示（万一观察者没触发）
+  window.setTimeout(() => {
+    items.forEach((el) => {
+      const rect = el.getBoundingClientRect();
+      if (!el.classList.contains('is-visible') && rect.top < window.innerHeight) show(el);
+    });
+  }, 1500);
+}
+
 /* ---------------- 启动 ---------------- */
 
 function boot() {
+  initReveal();
   initScrollUI();
   initNavMenus();
   initDrawer();
