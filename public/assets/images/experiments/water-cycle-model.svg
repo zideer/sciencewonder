@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="水循环模拟实验实验封面插画"><defs>
+      <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="rgba(100,185,232,0.2)"/><stop offset="1" stop-color="rgba(50,168,121,0.26)"/>
+      </linearGradient>
+      <radialGradient id="glow" cx="28%" cy="18%" r="85%">
+        <stop offset="0" stop-color="#ffffff" stop-opacity=".9"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+      </radialGradient>
+      <filter id="soft" x="-20%" y="-20%" width="140%" height="140%">
+        <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#26364a" flood-opacity=".16"/>
+      </filter>
+    </defs>
+    <rect width="800" height="500" fill="#fffdf7"/>
+    <rect width="800" height="500" fill="url(#bg)"/>
+    <rect width="800" height="500" fill="url(#glow)"/>
+    <circle cx="157" cy="87" r="120" fill="#64b9e8" opacity=".14"/>
+    <circle cx="703" cy="393" r="150" fill="#32a879" opacity=".16"/>
+    <ellipse cx="400" cy="440" rx="240" ry="30" fill="#26364a" opacity=".07"/>
+    <g transform="translate(-2 6) rotate(2 400 260)" filter="url(#soft)"><g transform="translate(300 150) scale(1)" fill="#ffffff">
+    <circle cx="-44" cy="6" r="34"/>
+    <circle cx="0" cy="-14" r="46"/>
+    <circle cx="48" cy="8" r="32"/>
+    <rect x="-72" y="8" width="144" height="34" rx="17"/>
+  </g>
+    <line x1="270" y1="220" x2="258" y2="270" stroke="#64b9e8" stroke-width="7" stroke-linecap="round"/><line x1="310" y1="220" x2="298" y2="270" stroke="#64b9e8" stroke-width="7" stroke-linecap="round"/><line x1="350" y1="220" x2="338" y2="270" stroke="#64b9e8" stroke-width="7" stroke-linecap="round"/>
+    <path d="M180 360 q110 -60 220 0 q110 60 220 0 v90 h-440 z" fill="#32a879" opacity=".6"/>
+    <path d="M620 300 q80 40 0 80" fill="none" stroke="#64b9e8" stroke-width="6" stroke-linecap="round" opacity=".6"/></g>
+    <path d="M137 104 L140.64 113.36 L150 117 L140.64 120.64 L137 130 L133.36 120.64 L124 117 L133.36 113.36 Z" fill="#64b9e8" opacity="0.55"/><path d="M683 155 L686.36 163.64 L695 167 L686.36 170.36 L683 179 L679.64 170.36 L671 167 L679.64 163.64 Z" fill="#32a879" opacity="0.55"/><path d="M127 353 L129.8 360.2 L137 363 L129.8 365.8 L127 373 L124.2 365.8 L117 363 L124.2 360.2 Z" fill="#64b9e8" opacity="0.55"/><path d="M693 355 L696.36 363.64 L705 367 L696.36 370.36 L693 379 L689.64 370.36 L681 367 L689.64 363.64 Z" fill="#32a879" opacity="0.55"/></svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="互动工具插画：光路、磁场、杠杆和密度方块"><defs>
+      <linearGradient id="fbg" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="rgba(58,143,209,0.14)"/><stop offset="1" stop-color="rgba(255,214,90,0.2)"/>
+      </linearGradient>
+      <filter id="fsoft" x="-20%" y="-20%" width="140%" height="140%">
+        <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#26364a" flood-opacity=".15"/>
+      </filter>
+    </defs>
+    <rect width="800" height="600" fill="#fffdf7"/>
+    <rect width="800" height="600" fill="url(#fbg)"/>
+    <circle cx="96" cy="108" r="144" fill="#3a8fd1" opacity=".14"/>
+    <circle cx="720" cy="504" r="180" fill="#ffd65a" opacity=".13"/>
+    <g filter="url(#fsoft)"><g>
+      <polygon points="212,120 132,286 292,286" fill="#ffffff" opacity=".72" stroke="#ffffff" stroke-width="6" stroke-linejoin="round"/>
+      <path d="M46 202 L196 232" stroke="#fff3c4" stroke-width="11" stroke-linecap="round"/>
+      <path d="M244 244 L386 176" stroke="#e04747" stroke-width="8" stroke-linecap="round"/><path d="M244 244 L392 220" stroke="#f2c31b" stroke-width="8" stroke-linecap="round"/><path d="M244 244 L398 264" stroke="#32a879" stroke-width="8" stroke-linecap="round"/><path d="M244 244 L404 308" stroke="#3d7fc4" stroke-width="8" stroke-linecap="round"/><path d="M244 244 L410 352" stroke="#8a5bd0" stroke-width="8" stroke-linecap="round"/>
+    </g>
+    <g transform="rotate(-10 566 168)">
+      <rect x="456" y="138" width="220" height="60" rx="16" fill="#ff8a8a"/>
+      <rect x="566" y="138" width="110" height="60" rx="16" fill="#3a8fd1"/>
+      <rect x="566" y="138" width="40" height="60" fill="#3a8fd1"/>
+      <text x="500" y="180" text-anchor="middle" font-size="26" font-weight="900" fill="#ffffff" font-family="'Nunito','PingFang SC','Microsoft YaHei',sans-serif">N</text>
+      <text x="626" y="180" text-anchor="middle" font-size="26" font-weight="900" fill="#ffffff" font-family="'Nunito','PingFang SC','Microsoft YaHei',sans-serif">S</text>
+    </g>
+    <g>
+      <polygon points="244,506 196,566 292,566" fill="#32a879"/>
+      <rect x="110" y="478" width="280" height="18" rx="9" fill="#ffd65a" transform="rotate(-4 250 487)"/>
+      <rect x="140" y="420" width="56" height="56" rx="10" fill="#32a879"/>
+      <rect x="296" y="440" width="66" height="66" rx="12" fill="#1f7d59"/>
+    </g>
+    <g>
+    <rect x="482" y="344" width="210" height="176" rx="20" fill="#ffffff" opacity=".5"/>
+    <rect x="489" y="403.84000000000003" width="196" height="109.16000000000001" rx="14" fill="#bfe6f7" opacity=".82"/>
+    <rect x="482" y="344" width="210" height="176" rx="20" fill="none" stroke="#ffffff" stroke-width="6"/>
+    <rect x="498" y="358" width="9" height="80.96000000000001" rx="4.5" fill="#ffffff" opacity=".75"/>
+  </g>
+    <g transform="rotate(6 588 400)">
+      <rect x="542" y="352" width="86" height="88" rx="14" fill="#ff9c55"/>
+    </g>
+    <path d="M482 512 q54 -18 108 0" fill="none" stroke="#3a8fd1" stroke-width="5" opacity=".35"/>
+    <path d="M714 282 L717.92 292.08 L728 296 L717.92 299.92 L714 310 L710.08 299.92 L700 296 L710.08 292.08 Z" fill="#ffd65a" opacity="1"/><path d="M96 116 L99.36 124.64 L108 128 L99.36 131.36 L96 140 L92.64 131.36 L84 128 L92.64 124.64 Z" fill="#3a8fd1" opacity="1"/></g></svg>

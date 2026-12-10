@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="冰融化速度实验实验封面插画"><defs>
+      <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="rgba(100,185,232,0.2)"/><stop offset="1" stop-color="rgba(255,214,90,0.26)"/>
+      </linearGradient>
+      <radialGradient id="glow" cx="28%" cy="18%" r="85%">
+        <stop offset="0" stop-color="#ffffff" stop-opacity=".9"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+      </radialGradient>
+      <filter id="soft" x="-20%" y="-20%" width="140%" height="140%">
+        <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#26364a" flood-opacity=".16"/>
+      </filter>
+    </defs>
+    <rect width="800" height="500" fill="#fffdf7"/>
+    <rect width="800" height="500" fill="url(#bg)"/>
+    <rect width="800" height="500" fill="url(#glow)"/>
+    <circle cx="163" cy="83" r="120" fill="#64b9e8" opacity=".14"/>
+    <circle cx="707" cy="397" r="150" fill="#ffd65a" opacity=".16"/>
+    <ellipse cx="400" cy="440" rx="240" ry="30" fill="#26364a" opacity=".07"/>
+    <g transform="translate(-3 6) rotate(1 400 260)" filter="url(#soft)"><ellipse cx="400" cy="380" rx="200" ry="54" fill="#64b9e8" opacity=".25"/>
+    <rect x="300" y="230" width="150" height="130" rx="24" fill="rgba(100,185,232,0.5)" stroke="#64b9e8" stroke-width="5"/>
+    <rect x="330" y="255" width="50" height="46" rx="10" fill="#ffffff" opacity=".7"/>
+    <circle cx="470" cy="340" r="8" fill="#ffd65a" opacity="0.7"/><circle cx="500" cy="370" r="6" fill="#ffd65a" opacity="0.7"/><circle cx="440" cy="390" r="5" fill="#ffd65a" opacity="0.7"/></g>
+    <path d="M143 96 L147.76 108.24 L160 113 L147.76 117.76 L143 130 L138.24 117.76 L126 113 L138.24 108.24 Z" fill="#64b9e8" opacity="0.55"/><path d="M687 118 L691.2 128.8 L702 133 L691.2 137.2 L687 148 L682.8 137.2 L672 133 L682.8 128.8 Z" fill="#ffd65a" opacity="0.55"/><path d="M123 354 L126.64 363.36 L136 367 L126.64 370.64 L123 380 L119.36 370.64 L110 367 L119.36 363.36 Z" fill="#64b9e8" opacity="0.55"/><path d="M697 353 L699.8 360.2 L707 363 L699.8 365.8 L697 373 L694.2 365.8 L687 363 L694.2 360.2 Z" fill="#ffd65a" opacity="0.55"/></svg>

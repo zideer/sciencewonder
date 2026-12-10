@@ -1,0 +1,19 @@
+{
+  "name": "sciencewonder",
+  "private": true,
+  "version": "1.0.0",
+  "description": "ScienceWonder — 奇妙科学探索馆：面向中国小学生的中文科学实验与探索网站",
+  "type": "module",
+  "scripts": {
+    "gen": "node scripts/generate-pages.mjs",
+    "gen:images": "node scripts/generate-images.mjs",
+    "dev": "node scripts/generate-images.mjs && node scripts/generate-pages.mjs --base=/ && vite",
+    "build": "node scripts/generate-images.mjs && node scripts/generate-pages.mjs --base=/sciencewonder/ && vite build",
+    "preview": "vite preview --port 4173",
+    "check": "node scripts/check-links.mjs"
+  },
+  "devDependencies": {
+    "playwright": "^1.65.2",
+    "vite": "^6.3.5"
+  }
+}

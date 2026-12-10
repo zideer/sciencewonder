@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="密度与浮沉实验室插画：水中的橙色方块与浮力、重力箭头"><defs>
+      <linearGradient id="fbg" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="rgba(50,168,121,0.14)"/><stop offset="1" stop-color="rgba(100,185,232,0.2)"/>
+      </linearGradient>
+      <filter id="fsoft" x="-20%" y="-20%" width="140%" height="140%">
+        <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#26364a" flood-opacity=".15"/>
+      </filter>
+    </defs>
+    <rect width="800" height="500" fill="#fffdf7"/>
+    <rect width="800" height="500" fill="url(#fbg)"/>
+    <circle cx="96" cy="90" r="120" fill="#32a879" opacity=".14"/>
+    <circle cx="720" cy="420" r="150" fill="#64b9e8" opacity=".13"/>
+    <g filter="url(#fsoft)"><g>
+    <rect x="230" y="120" width="330" height="320" rx="20" fill="#ffffff" opacity=".5"/>
+    <rect x="237" y="228.8" width="316" height="204.20000000000002" rx="14" fill="#64b9e8" opacity=".82"/>
+    <rect x="230" y="120" width="330" height="320" rx="20" fill="none" stroke="#ffffff" stroke-width="6"/>
+    <rect x="246" y="134" width="9" height="147.20000000000002" rx="4.5" fill="#ffffff" opacity=".75"/>
+  </g>
+    <rect x="250" y="240" width="290" height="180" fill="#64b9e8" opacity=".12"/>
+    <g transform="rotate(7 398 232)">
+      <rect x="343" y="176" width="110" height="112" rx="16" fill="#ff9c55"/>
+      <rect x="356" y="190" width="34" height="22" rx="10" fill="#ffffff" opacity=".5"/>
+    </g>
+    <rect x="296" y="378" width="66" height="56" rx="10" fill="#7c8b9c"/>
+    <line x1="512" y1="266" x2="512" y2="200" stroke="#32a879" stroke-width="8" stroke-linecap="round"/>
+    <polygon points="512,180 497,208 527,208" fill="#32a879"/>
+    <text x="528" y="198" font-size="22" font-style="italic" fill="#1f7d59" font-family="'Nunito','PingFang SC','Microsoft YaHei',sans-serif">F</text>
+    <line x1="286" y1="250" x2="286" y2="322" stroke="#26364A" stroke-width="8" stroke-linecap="round" opacity=".6"/>
+    <polygon points="286,340 271,312 301,312" fill="#26364A" opacity=".6"/>
+    <text x="252" y="300" font-size="22" font-style="italic" fill="#26364A" opacity=".65" font-family="'Nunito','PingFang SC','Microsoft YaHei',sans-serif">G</text>
+    <text x="624" y="196" font-size="24" fill="#26364A" opacity=".5" font-family="'Nunito','PingFang SC','Microsoft YaHei',sans-serif">ρ</text>
+    <path d="M650 326 L653.92 336.08 L664 340 L653.92 343.92 L650 354 L646.08 343.92 L636 340 L646.08 336.08 Z" fill="#64b9e8" opacity="1"/></g></svg>

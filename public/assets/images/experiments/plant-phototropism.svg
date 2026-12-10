@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="植物向光性观察实验封面插画"><defs>
+      <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="rgba(50,168,121,0.2)"/><stop offset="1" stop-color="rgba(232,137,74,0.26)"/>
+      </linearGradient>
+      <radialGradient id="glow" cx="28%" cy="18%" r="85%">
+        <stop offset="0" stop-color="#ffffff" stop-opacity=".9"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+      </radialGradient>
+      <filter id="soft" x="-20%" y="-20%" width="140%" height="140%">
+        <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#26364a" flood-opacity=".16"/>
+      </filter>
+    </defs>
+    <rect width="800" height="500" fill="#fffdf7"/>
+    <rect width="800" height="500" fill="url(#bg)"/>
+    <rect width="800" height="500" fill="url(#glow)"/>
+    <circle cx="113" cy="83" r="120" fill="#32a879" opacity=".14"/>
+    <circle cx="707" cy="397" r="150" fill="#e8894a" opacity=".16"/>
+    <ellipse cx="400" cy="440" rx="240" ry="30" fill="#26364a" opacity=".07"/>
+    <g transform="translate(3 6) rotate(0 400 260)" filter="url(#soft)"><path d="M400 420 v-170" stroke="#1e9465" stroke-width="14" stroke-linecap="round"/>
+    <g transform="translate(400 280) rotate(-32)">
+    <path d="M0 0 C50.4 -75.60000000000001 126 -33.6 134.4 0 C100.8 50.4 33.6 42 0 0 Z" fill="#e8894a"/>
+    <path d="M6 0 C50.4 -16.8 92.4 -8.4 121.8 -2" stroke="#ffb172" stroke-width="3" fill="none" opacity=".7"/>
+  </g><g transform="translate(400 320) rotate(208)">
+    <path d="M0 0 C43.199999999999996 -64.8 108 -28.8 115.2 0 C86.39999999999999 43.199999999999996 28.8 36 0 0 Z" fill="#32a879"/>
+    <path d="M6 0 C43.199999999999996 -14.4 79.2 -7.2 104.39999999999999 -2" stroke="#5ad0a1" stroke-width="3" fill="none" opacity=".7"/>
+  </g>
+    <path d="M250 420 h300" stroke="#ca6b2c" stroke-width="10" stroke-linecap="round" opacity=".4"/>
+    <circle cx="540" cy="180" r="46" fill="#e8894a" opacity=".5"/></g>
+    <path d="M93 96 L97.76 108.24 L110 113 L97.76 117.76 L93 130 L88.24 117.76 L76 113 L88.24 108.24 Z" fill="#32a879" opacity="0.55"/><path d="M687 140 L690.64 149.36 L700 153 L690.64 156.64 L687 166 L683.36 156.64 L674 153 L683.36 149.36 Z" fill="#e8894a" opacity="0.55"/><path d="M123 353 L126.92 363.08 L137 367 L126.92 370.92 L123 381 L119.08 370.92 L109 367 L119.08 363.08 Z" fill="#32a879" opacity="0.55"/><path d="M697 348 L701.2 358.8 L712 363 L701.2 367.2 L697 378 L692.8 367.2 L682 363 L692.8 358.8 Z" fill="#e8894a" opacity="0.55"/></svg>

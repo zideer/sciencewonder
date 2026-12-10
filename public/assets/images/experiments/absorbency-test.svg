@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="材料吸水性测试实验封面插画"><defs>
+      <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="rgba(50,168,121,0.2)"/><stop offset="1" stop-color="rgba(100,185,232,0.26)"/>
+      </linearGradient>
+      <radialGradient id="glow" cx="28%" cy="18%" r="85%">
+        <stop offset="0" stop-color="#ffffff" stop-opacity=".9"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+      </radialGradient>
+      <filter id="soft" x="-20%" y="-20%" width="140%" height="140%">
+        <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#26364a" flood-opacity=".16"/>
+      </filter>
+    </defs>
+    <rect width="800" height="500" fill="#fffdf7"/>
+    <rect width="800" height="500" fill="url(#bg)"/>
+    <rect width="800" height="500" fill="url(#glow)"/>
+    <circle cx="158" cy="98" r="120" fill="#32a879" opacity=".14"/>
+    <circle cx="692" cy="382" r="150" fill="#64b9e8" opacity=".16"/>
+    <ellipse cx="400" cy="440" rx="240" ry="30" fill="#26364a" opacity=".07"/>
+    <g transform="translate(-4 6) rotate(3 400 260)" filter="url(#soft)"><rect x="250" y="220" width="300" height="170" rx="26" fill="#32a879"/>
+    <circle cx="285" cy="255" r="6" fill="#148a5b" opacity=".5"/><circle cx="359" cy="255" r="9" fill="#148a5b" opacity=".5"/><circle cx="433" cy="255" r="12" fill="#148a5b" opacity=".5"/><circle cx="507" cy="255" r="6" fill="#148a5b" opacity=".5"/><circle cx="285" cy="301" r="9" fill="#148a5b" opacity=".5"/><circle cx="359" cy="301" r="12" fill="#148a5b" opacity=".5"/><circle cx="433" cy="301" r="6" fill="#148a5b" opacity=".5"/><circle cx="507" cy="301" r="9" fill="#148a5b" opacity=".5"/><circle cx="285" cy="347" r="12" fill="#148a5b" opacity=".5"/><circle cx="359" cy="347" r="6" fill="#148a5b" opacity=".5"/><circle cx="433" cy="347" r="9" fill="#148a5b" opacity=".5"/><circle cx="507" cy="347" r="12" fill="#148a5b" opacity=".5"/>
+    <circle cx="600" cy="250" r="12" fill="#64b9e8" opacity="0.7"/><circle cx="640" cy="300" r="8" fill="#64b9e8" opacity="0.7"/><circle cx="590" cy="180" r="6" fill="#64b9e8" opacity="0.7"/></g>
+    <path d="M138 112 L142.48 123.52 L154 128 L142.48 132.48 L138 144 L133.52 132.48 L122 128 L133.52 123.52 Z" fill="#32a879" opacity="0.55"/><path d="M672 117 L675.08 124.92 L683 128 L675.08 131.08 L672 139 L668.92 131.08 L661 128 L668.92 124.92 Z" fill="#64b9e8" opacity="0.55"/><path d="M138 340 L141.36 348.64 L150 352 L141.36 355.36 L138 364 L134.64 355.36 L126 352 L134.64 348.64 Z" fill="#32a879" opacity="0.55"/><path d="M682 366 L685.36 374.64 L694 378 L685.36 381.36 L682 390 L678.64 381.36 L670 378 L678.64 374.64 Z" fill="#64b9e8" opacity="0.55"/></svg>

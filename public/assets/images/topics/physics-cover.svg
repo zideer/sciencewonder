@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="物理奇妙世界封面插画"><defs>
+      <linearGradient id="tbg" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="rgba(58,143,209,0.22)"/><stop offset="1" stop-color="rgba(34,107,158,0.3)"/>
+      </linearGradient>
+      <filter id="soft" x="-20%" y="-20%" width="140%" height="140%">
+        <feDropShadow dx="0" dy="12" stdDeviation="16" flood-color="#26364a" flood-opacity=".18"/>
+      </filter>
+    </defs>
+    <rect width="1200" height="675" fill="#fffdf7"/>
+    <rect width="1200" height="675" fill="url(#tbg)"/>
+    <circle cx="206" cy="120" r="190" fill="#3a8fd1" opacity=".18"/>
+    <circle cx="1004" cy="560" r="230" fill="#226b9e" opacity=".16"/>
+    <ellipse cx="600" cy="604" rx="340" ry="40" fill="#26364a" opacity=".08"/>
+    <g transform="translate(200 60) scale(1)" filter="url(#soft)"><polygon points="360,110 250,340 470,340" fill="#ffffff" opacity=".65" stroke="#ffffff" stroke-width="7" stroke-linejoin="round"/>
+    <line x1="80" y1="200" x2="355" y2="200" stroke="#ffe9a8" stroke-width="9" stroke-linecap="round"/>
+    <line x1="452" y1="232" x2="740" y2="252" stroke="#e04747" stroke-width="7" stroke-linecap="round"/><line x1="452" y1="238" x2="740" y2="278" stroke="#f0851f" stroke-width="7" stroke-linecap="round"/><line x1="452" y1="244" x2="740" y2="304" stroke="#f2c31b" stroke-width="7" stroke-linecap="round"/><line x1="452" y1="250" x2="740" y2="330" stroke="#32a879" stroke-width="7" stroke-linecap="round"/><line x1="452" y1="256" x2="740" y2="356" stroke="#3d7fc4" stroke-width="7" stroke-linecap="round"/><line x1="452" y1="262" x2="740" y2="382" stroke="#4b5bb8" stroke-width="7" stroke-linecap="round"/><line x1="452" y1="268" x2="740" y2="408" stroke="#8a5bd0" stroke-width="7" stroke-linecap="round"/><path d="M180 366 L183.92 376.08 L194 380 L183.92 383.92 L180 394 L176.08 383.92 L166 380 L176.08 376.08 Z" fill="#226b9e" opacity="1"/></g>
+    <path d="M126 80 L130.48 91.52 L142 96 L130.48 100.48 L126 112 L121.52 100.48 L110 96 L121.52 91.52 Z" fill="#3a8fd1" opacity="0.55"/><path d="M644 149 L648.76 161.24 L661 166 L648.76 170.76 L644 183 L639.24 170.76 L627 166 L639.24 161.24 Z" fill="#226b9e" opacity="0.55"/><path d="M136 369 L140.2 379.8 L151 384 L140.2 388.2 L136 399 L131.8 388.2 L121 384 L131.8 379.8 Z" fill="#3a8fd1" opacity="0.55"/><path d="M714 361 L718.2 371.8 L729 376 L718.2 380.2 L714 391 L709.8 380.2 L699 376 L709.8 371.8 Z" fill="#226b9e" opacity="0.55"/></svg>

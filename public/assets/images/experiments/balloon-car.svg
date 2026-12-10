@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="气球动力车实验封面插画"><defs>
+      <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="rgba(228,112,111,0.2)"/><stop offset="1" stop-color="rgba(100,185,232,0.26)"/>
+      </linearGradient>
+      <radialGradient id="glow" cx="28%" cy="18%" r="85%">
+        <stop offset="0" stop-color="#ffffff" stop-opacity=".9"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+      </radialGradient>
+      <filter id="soft" x="-20%" y="-20%" width="140%" height="140%">
+        <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#26364a" flood-opacity=".16"/>
+      </filter>
+    </defs>
+    <rect width="800" height="500" fill="#fffdf7"/>
+    <rect width="800" height="500" fill="url(#bg)"/>
+    <rect width="800" height="500" fill="url(#glow)"/>
+    <circle cx="165" cy="135" r="120" fill="#e4706f" opacity=".14"/>
+    <circle cx="655" cy="385" r="150" fill="#64b9e8" opacity=".16"/>
+    <ellipse cx="400" cy="440" rx="240" ry="30" fill="#26364a" opacity=".07"/>
+    <g transform="translate(4 6) rotate(3 400 260)" filter="url(#soft)"><rect x="250" y="250" width="300" height="90" rx="26" fill="#e4706f"/>
+    <rect x="320" y="200" width="150" height="70" rx="22" fill="#fe8a89"/>
+    <circle cx="310" cy="350" r="40" fill="#26364A"/><circle cx="310" cy="350" r="16" fill="#ffffff"/>
+    <circle cx="490" cy="350" r="40" fill="#26364A"/><circle cx="490" cy="350" r="16" fill="#ffffff"/>
+    <ellipse cx="170" cy="270" rx="46" ry="40" fill="#64b9e8"/>
+    <path d="M212 270 h40" stroke="#64b9e8" stroke-width="8" stroke-linecap="round"/></g>
+    <path d="M145 112 L148.64 121.36 L158 125 L148.64 128.64 L145 138 L141.36 128.64 L132 125 L141.36 121.36 Z" fill="#e4706f" opacity="0.55"/><path d="M635 151 L638.92 161.08 L649 165 L638.92 168.92 L635 179 L631.08 168.92 L621 165 L631.08 161.08 Z" fill="#64b9e8" opacity="0.55"/><path d="M145 344 L148.08 351.92 L156 355 L148.08 358.08 L145 366 L141.92 358.08 L134 355 L141.92 351.92 Z" fill="#e4706f" opacity="0.55"/><path d="M685 373 L688.36 381.64 L697 385 L688.36 388.36 L685 397 L681.64 388.36 L673 385 L681.64 381.64 Z" fill="#64b9e8" opacity="0.55"/></svg>

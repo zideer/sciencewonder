@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="奇妙科学探索馆标志"><defs>
+      <linearGradient id="lg" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#32a879"/><stop offset=".55" stop-color="#2e9ca6"/><stop offset="1" stop-color="#2b83b5"/>
+      </linearGradient>
+    </defs>
+    <rect width="64" height="64" rx="18" fill="url(#lg)"/>
+    <path d="M26 13 h12 v17 l14 22 q4 7 -5 7 h-30 q-9 0 -5 -7 l14 -22 z" fill="#ffffff" opacity=".96"/>
+    <path d="M22 40 h20 l7 13 q2 4 -4 4 h-26 q-6 0 -4 -4 z" fill="#ffd65a"/>
+    <circle cx="28" cy="45" r="2.6" fill="#ffffff" opacity=".85"/>
+    <circle cx="35" cy="50" r="1.8" fill="#ffffff" opacity=".7"/>
+    <path d="M49 8.5 L50.82 13.18 L55.5 15 L50.82 16.82 L49 21.5 L47.18 16.82 L42.5 15 L47.18 13.18 Z" fill="#ffd65a" opacity="1"/></svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="生活中的科学封面插画"><defs>
+      <linearGradient id="tbg" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="rgba(211,160,42,0.22)"/><stop offset="1" stop-color="rgba(156,115,18,0.3)"/>
+      </linearGradient>
+      <filter id="soft" x="-20%" y="-20%" width="140%" height="140%">
+        <feDropShadow dx="0" dy="12" stdDeviation="16" flood-color="#26364a" flood-opacity=".18"/>
+      </filter>
+    </defs>
+    <rect width="1200" height="675" fill="#fffdf7"/>
+    <rect width="1200" height="675" fill="url(#tbg)"/>
+    <circle cx="191" cy="120" r="190" fill="#d3a02a" opacity=".18"/>
+    <circle cx="999" cy="560" r="230" fill="#9c7312" opacity=".16"/>
+    <ellipse cx="600" cy="604" rx="340" ry="40" fill="#26364a" opacity=".08"/>
+    <g transform="translate(200 60) scale(1)" filter="url(#soft)"><g>
+    <path d="M300 180 h180 l-21.599999999999998 171 q-2 14 -16 14 h-108 q-14 0 -16 -14 z" fill="#ffffff" opacity=".85" stroke="#ffffff" stroke-width="4"/>
+    <path d="M306 190 h168 l-12.600000000000001 88.92 h-154.8 z" fill="#d3a02a" opacity=".85"/>
+  </g><circle cx="400" cy="260" r="140" fill="rgba(211,160,42,0.25)" stroke="#d3a02a" stroke-width="6"/>
+    <path d="M300 200 a120 120 0 0 1 80 -50" fill="none" stroke="#ffffff" stroke-width="12" stroke-linecap="round" opacity=".8"/>
+    <circle cx="470" cy="310" r="30" fill="rgba(156,115,18,0.4)"/>
+    <circle cx="330" cy="330" r="20" fill="rgba(156,115,18,0.35)"/></g>
+    <path d="M131 104 L135.76 116.24 L148 121 L135.76 125.76 L131 138 L126.24 125.76 L114 121 L126.24 116.24 Z" fill="#d3a02a" opacity="0.55"/><path d="M679 108 L682.64 117.36 L692 121 L682.64 124.64 L679 134 L675.36 124.64 L666 121 L675.36 117.36 Z" fill="#9c7312" opacity="0.55"/><path d="M131 343 L135.48 354.52 L147 359 L135.48 363.48 L131 375 L126.52 363.48 L115 359 L126.52 354.52 Z" fill="#d3a02a" opacity="0.55"/><path d="M689 360 L692.08 367.92 L700 371 L692.08 374.08 L689 382 L685.92 374.08 L678 371 L685.92 367.92 Z" fill="#9c7312" opacity="0.55"/></svg>

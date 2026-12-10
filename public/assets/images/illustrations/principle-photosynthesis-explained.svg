@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="光合作用插画：阳光、二氧化碳、水和叶绿体"><defs>
+      <linearGradient id="fbg" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="rgba(50,168,121,0.14)"/><stop offset="1" stop-color="rgba(255,214,90,0.2)"/>
+      </linearGradient>
+      <filter id="fsoft" x="-20%" y="-20%" width="140%" height="140%">
+        <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#26364a" flood-opacity=".15"/>
+      </filter>
+    </defs>
+    <rect width="800" height="500" fill="#fffdf7"/>
+    <rect width="800" height="500" fill="url(#fbg)"/>
+    <circle cx="96" cy="90" r="120" fill="#32a879" opacity=".14"/>
+    <circle cx="720" cy="420" r="150" fill="#ffd65a" opacity=".13"/>
+    <g filter="url(#fsoft)"><circle cx="118" cy="98" r="46" fill="#ffd65a"/>
+    <line x1="176.0" y1="98.0" x2="196.0" y2="98.0" stroke="#ffd65a" stroke-width="8" stroke-linecap="round" opacity=".85"/><line x1="159.0" y1="139.0" x2="173.2" y2="153.2" stroke="#ffd65a" stroke-width="8" stroke-linecap="round" opacity=".85"/><line x1="118.0" y1="156.0" x2="118.0" y2="176.0" stroke="#ffd65a" stroke-width="8" stroke-linecap="round" opacity=".85"/><line x1="77.0" y1="139.0" x2="62.8" y2="153.2" stroke="#ffd65a" stroke-width="8" stroke-linecap="round" opacity=".85"/><line x1="60.0" y1="98.0" x2="40.0" y2="98.0" stroke="#ffd65a" stroke-width="8" stroke-linecap="round" opacity=".85"/><line x1="77.0" y1="57.0" x2="62.8" y2="42.8" stroke="#ffd65a" stroke-width="8" stroke-linecap="round" opacity=".85"/><line x1="118.0" y1="40.0" x2="118.0" y2="20.0" stroke="#ffd65a" stroke-width="8" stroke-linecap="round" opacity=".85"/><line x1="159.0" y1="57.0" x2="173.2" y2="42.8" stroke="#ffd65a" stroke-width="8" stroke-linecap="round" opacity=".85"/>
+    <g transform="translate(330 300) rotate(-24)">
+    <path d="M0 0 C72 -108 180 -48 192 0 C144 72 48 60 0 0 Z" fill="#4fae7c"/>
+    <path d="M6 0 C72 -24 132 -12 174 -2" stroke="#77d6a4" stroke-width="3" fill="none" opacity=".7"/>
+  </g>
+    <g transform="translate(300 250) rotate(190)">
+    <path d="M0 0 C51.6 -77.4 129 -34.4 137.6 0 C103.2 51.6 34.4 43 0 0 Z" fill="#7cc79a"/>
+    <path d="M6 0 C51.6 -17.2 94.60000000000001 -8.6 124.7 -2" stroke="#a4efc2" stroke-width="3" fill="none" opacity=".7"/>
+  </g>
+    <path d="M300 406 q-20 -70 10 -130" fill="none" stroke="#2f7d55" stroke-width="10" stroke-linecap="round"/>
+    <line x1="196" y1="150" x2="286" y2="210" stroke="#ffd65a" stroke-width="7" stroke-linecap="round" opacity="0.8"/><line x1="222" y1="160" x2="304" y2="226" stroke="#ffd65a" stroke-width="7" stroke-linecap="round" opacity="0.6200000000000001"/><line x1="248" y1="170" x2="322" y2="242" stroke="#ffd65a" stroke-width="7" stroke-linecap="round" opacity="0.44000000000000006"/>
+    <g transform="translate(560 132)">
+      <path d="M0 40 h110" stroke="#32a879" stroke-width="9" stroke-linecap="round"/>
+      <polygon points="110,40 88,28 88,52" fill="#32a879"/>
+      <text x="0" y="16" font-size="24" fill="#1f7d59" font-family="'Nunito','PingFang SC','Microsoft YaHei',sans-serif">O2</text>
+    </g>
+    <g transform="translate(560 300)">
+      <path d="M110 0 h-96" stroke="#6b7f96" stroke-width="9" stroke-linecap="round"/>
+      <polygon points="14,0 36,-12 36,12" fill="#6b7f96"/>
+      <text x="46" y="-14" font-size="24" fill="#6b7f96" font-family="'Nunito','PingFang SC','Microsoft YaHei',sans-serif">CO2</text>
+    </g>
+    <g transform="translate(560 404)">
+      <path d="M0 -18 q30 18 0 36 M-26 -18 q30 18 0 36" fill="none" stroke="#3a8fd1" stroke-width="7" stroke-linecap="round"/>
+      <text x="20" y="8" font-size="22" fill="#2b83b5" font-family="'Nunito','PingFang SC','Microsoft YaHei',sans-serif">H2O</text>
+    </g>
+    <g transform="translate(404 420)">
+      <circle r="66" fill="#ffffff" opacity=".75"/>
+      <circle r="66" fill="none" stroke="#32a879" stroke-width="6" opacity=".6"/>
+      <rect x="-34" y="-30" width="12" height="60" rx="6" fill="#32a879" opacity=".75"/><rect x="-10" y="-30" width="12" height="60" rx="6" fill="#32a879" opacity=".75"/><rect x="14" y="-30" width="12" height="60" rx="6" fill="#32a879" opacity=".75"/>
+      <circle cx="-40" cy="30" r="10" fill="#7cc79a"/>
+      <circle cx="40" cy="30" r="10" fill="#7cc79a"/>
+    </g></g></svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="简易潜望镜实验封面插画"><defs>
+      <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="rgba(46,156,166,0.2)"/><stop offset="1" stop-color="rgba(100,185,232,0.26)"/>
+      </linearGradient>
+      <radialGradient id="glow" cx="28%" cy="18%" r="85%">
+        <stop offset="0" stop-color="#ffffff" stop-opacity=".9"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+      </radialGradient>
+      <filter id="soft" x="-20%" y="-20%" width="140%" height="140%">
+        <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#26364a" flood-opacity=".16"/>
+      </filter>
+    </defs>
+    <rect width="800" height="500" fill="#fffdf7"/>
+    <rect width="800" height="500" fill="url(#bg)"/>
+    <rect width="800" height="500" fill="url(#glow)"/>
+    <circle cx="171" cy="81" r="120" fill="#2e9ca6" opacity=".14"/>
+    <circle cx="709" cy="399" r="150" fill="#64b9e8" opacity=".16"/>
+    <ellipse cx="400" cy="440" rx="240" ry="30" fill="#26364a" opacity=".07"/>
+    <g transform="translate(0 6) rotate(2 400 260)" filter="url(#soft)"><path d="M300 140 h160 v60 h-60 v160 h60 v60 h-160 v-60 h60 v-160 h-60 z" fill="#2e9ca6"/>
+    <rect x="300" y="140" width="70" height="60" fill="#64b9e8" opacity=".7"/>
+    <rect x="390" y="360" width="70" height="60" fill="#64b9e8" opacity=".7"/>
+    <path d="M220 170 h80 M500 390 h80" stroke="#64b9e8" stroke-width="6" stroke-dasharray="8 6"/></g>
+    <path d="M151 96 L155.2 106.8 L166 111 L155.2 115.2 L151 126 L146.8 115.2 L136 111 L146.8 106.8 Z" fill="#2e9ca6" opacity="0.55"/><path d="M689 106 L693.2 116.8 L704 121 L693.2 125.2 L689 136 L684.8 125.2 L674 121 L684.8 116.8 Z" fill="#64b9e8" opacity="0.55"/><path d="M121 354 L125.2 364.8 L136 369 L125.2 373.2 L121 384 L116.8 373.2 L106 369 L116.8 364.8 Z" fill="#2e9ca6" opacity="0.55"/><path d="M699 348 L702.64 357.36 L712 361 L702.64 364.64 L699 374 L695.36 364.64 L686 361 L695.36 357.36 Z" fill="#64b9e8" opacity="0.55"/></svg>

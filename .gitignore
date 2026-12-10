@@ -1,0 +1,24 @@
+node_modules/
+dist/
+.vite/
+*.local
+*.log
+.DS_Store
+Thumbs.db
+npm-debug.log*
+.vscode/
+.idea/
+
+# 由 scripts/generate-pages.mjs 生成的静态页面（构建时重新生成）
+/index.html
+/404.html
+/experiments/
+/topics/
+/principles/
+/tools/
+/scientists/
+/challenges/
+/my-lab/
+/about/
+/for-parents/
+/search/

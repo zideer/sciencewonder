@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="创意科学与发明封面插画"><defs>
+      <linearGradient id="tbg" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="rgba(228,112,111,0.22)"/><stop offset="1" stop-color="rgba(184,77,76,0.3)"/>
+      </linearGradient>
+      <filter id="soft" x="-20%" y="-20%" width="140%" height="140%">
+        <feDropShadow dx="0" dy="12" stdDeviation="16" flood-color="#26364a" flood-opacity=".18"/>
+      </filter>
+    </defs>
+    <rect width="1200" height="675" fill="#fffdf7"/>
+    <rect width="1200" height="675" fill="url(#tbg)"/>
+    <circle cx="238" cy="120" r="190" fill="#e4706f" opacity=".18"/>
+    <circle cx="1032" cy="560" r="230" fill="#b84d4c" opacity=".16"/>
+    <ellipse cx="600" cy="604" rx="340" ry="40" fill="#26364a" opacity=".08"/>
+    <g transform="translate(200 60) scale(1)" filter="url(#soft)"><circle cx="400" cy="220" r="96" fill="#b84d4c"/><rect x="370" y="300" width="60" height="90" rx="14" fill="#e4706f"/><path d="M540 132 L545.04 144.96 L558 150 L545.04 155.04 L540 168 L534.96 155.04 L522 150 L534.96 144.96 Z" fill="#e4706f" opacity="1"/><path d="M280 316 L283.92 326.08 L294 330 L283.92 333.92 L280 344 L276.08 333.92 L266 330 L276.08 326.08 Z" fill="#b84d4c" opacity="1"/></g>
+    <path d="M98 112 L102.48 123.52 L114 128 L102.48 132.48 L98 144 L93.52 132.48 L82 128 L93.52 123.52 Z" fill="#e4706f" opacity="0.55"/><path d="M632 125 L635.64 134.36 L645 138 L635.64 141.64 L632 151 L628.36 141.64 L619 138 L628.36 134.36 Z" fill="#b84d4c" opacity="0.55"/><path d="M148 342 L150.8 349.2 L158 352 L150.8 354.8 L148 362 L145.2 354.8 L138 352 L145.2 349.2 Z" fill="#e4706f" opacity="0.55"/><path d="M682 374 L685.92 384.08 L696 388 L685.92 391.92 L682 402 L678.08 391.92 L668 388 L678.08 384.08 Z" fill="#b84d4c" opacity="0.55"/></svg>

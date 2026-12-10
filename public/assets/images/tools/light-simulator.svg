@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="光的反射与折射模拟器插画：光线在空气和水的分界面上改变方向"><defs>
+      <linearGradient id="fbg" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="rgba(100,185,232,0.14)"/><stop offset="1" stop-color="rgba(255,214,90,0.2)"/>
+      </linearGradient>
+      <filter id="fsoft" x="-20%" y="-20%" width="140%" height="140%">
+        <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#26364a" flood-opacity=".15"/>
+      </filter>
+    </defs>
+    <rect width="800" height="500" fill="#fffdf7"/>
+    <rect width="800" height="500" fill="url(#fbg)"/>
+    <circle cx="96" cy="90" r="120" fill="#64b9e8" opacity=".14"/>
+    <circle cx="720" cy="420" r="150" fill="#ffd65a" opacity=".13"/>
+    <g filter="url(#fsoft)"><rect x="0" y="300" width="800" height="200" fill="#64b9e8" opacity=".18"/>
+    <line x1="0" y1="300" x2="800" y2="300" stroke="#64b9e8" stroke-width="5" opacity=".65"/>
+    <line x1="400" y1="60" x2="400" y2="466" stroke="#26364A" stroke-width="3" stroke-dasharray="9 9" opacity=".35"/>
+    <path d="M150 78 L400 300" stroke="#f2c31b" stroke-width="11" stroke-linecap="round"/>
+    <path d="M400 300 L652 78" stroke="#f2c31b" stroke-width="9" stroke-linecap="round" opacity=".7"/>
+    <path d="M400 300 L518 468" stroke="#f0851f" stroke-width="10" stroke-linecap="round"/>
+    <path d="M343.0 249.7 A76 76 0 0 1 400.0 224.0" fill="none" stroke="#26364A" stroke-width="3" opacity=".45"/>
+    <path d="M437.4 354.4 A66 66 0 0 1 400.0 366.0" fill="none" stroke="#26364A" stroke-width="3" opacity=".45"/>
+    <circle cx="400" cy="300" r="9" fill="#26364A"/>
+    <text x="418" y="218" font-size="24" font-style="italic" fill="#26364A" opacity=".68" font-family="'Nunito','PingFang SC','Microsoft YaHei',sans-serif">θ1</text>
+    <text x="424" y="384" font-size="24" font-style="italic" fill="#26364A" opacity=".68" font-family="'Nunito','PingFang SC','Microsoft YaHei',sans-serif">θ2</text>
+    <text x="42" y="268" font-size="22" fill="#26364A" opacity=".55" font-family="'Nunito','PingFang SC','Microsoft YaHei',sans-serif">空气</text>
+    <text x="42" y="344" font-size="22" fill="#2b83b5" opacity=".8" font-family="'Nunito','PingFang SC','Microsoft YaHei',sans-serif">水</text>
+    <path d="M700 104 L703.92 114.08 L714 118 L703.92 121.92 L700 132 L696.08 121.92 L686 118 L696.08 114.08 Z" fill="#ffd65a" opacity="1"/><path d="M120 392 L123.36 400.64 L132 404 L123.36 407.36 L120 416 L116.64 407.36 L108 404 L116.64 400.64 Z" fill="#ffd65a" opacity="0.8"/></g></svg>

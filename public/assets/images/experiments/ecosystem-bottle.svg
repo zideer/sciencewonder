@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="生态瓶观察实验封面插画"><defs>
+      <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="rgba(50,168,121,0.2)"/><stop offset="1" stop-color="rgba(100,185,232,0.26)"/>
+      </linearGradient>
+      <radialGradient id="glow" cx="28%" cy="18%" r="85%">
+        <stop offset="0" stop-color="#ffffff" stop-opacity=".9"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+      </radialGradient>
+      <filter id="soft" x="-20%" y="-20%" width="140%" height="140%">
+        <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#26364a" flood-opacity=".16"/>
+      </filter>
+    </defs>
+    <rect width="800" height="500" fill="#fffdf7"/>
+    <rect width="800" height="500" fill="url(#bg)"/>
+    <rect width="800" height="500" fill="url(#glow)"/>
+    <circle cx="120" cy="110" r="120" fill="#32a879" opacity=".14"/>
+    <circle cx="680" cy="390" r="150" fill="#64b9e8" opacity=".16"/>
+    <ellipse cx="400" cy="440" rx="240" ry="30" fill="#26364a" opacity=".07"/>
+    <g transform="translate(-4 6) rotate(0 400 260)" filter="url(#soft)"><rect x="280" y="90" width="240" height="340" rx="60" fill="#ffffff" opacity=".45" stroke="#ffffff" stroke-width="8"/>
+    <rect x="288" y="280" width="224" height="142" rx="50" fill="#32a879" opacity=".5"/>
+    <g transform="translate(400 350) rotate(-40)">
+    <path d="M0 0 C36 -54 90 -24 96 0 C72 36 24 30 0 0 Z" fill="#64b9e8"/>
+    <path d="M6 0 C36 -12 66 -6 87 -2" stroke="#8ce1ff" stroke-width="3" fill="none" opacity=".7"/>
+  </g><g transform="translate(400 320) rotate(210)">
+    <path d="M0 0 C28.799999999999997 -43.2 72 -19.200000000000003 76.80000000000001 0 C57.599999999999994 28.799999999999997 19.200000000000003 24 0 0 Z" fill="#64b9e8"/>
+    <path d="M6 0 C28.799999999999997 -9.600000000000001 52.800000000000004 -4.800000000000001 69.6 -2" stroke="#8ce1ff" stroke-width="3" fill="none" opacity=".7"/>
+  </g>
+    <circle cx="340" cy="180" r="9" fill="#ffffff" opacity="0.7"/><circle cx="450" cy="200" r="7" fill="#ffffff" opacity="0.7"/>
+    <rect x="330" y="90" width="140" height="18" rx="9" fill="#50c697"/></g>
+    <path d="M100 104 L104.48 115.52 L116 120 L104.48 124.48 L100 136 L95.52 124.48 L84 120 L95.52 115.52 Z" fill="#32a879" opacity="0.55"/><path d="M660 107 L663.64 116.36 L673 120 L663.64 123.64 L660 133 L656.36 123.64 L647 120 L656.36 116.36 Z" fill="#64b9e8" opacity="0.55"/><path d="M120 344 L124.48 355.52 L136 360 L124.48 364.48 L120 376 L115.52 364.48 L104 360 L115.52 355.52 Z" fill="#32a879" opacity="0.55"/><path d="M690 349 L693.08 356.92 L701 360 L693.08 363.08 L690 371 L686.92 363.08 L679 360 L686.92 356.92 Z" fill="#64b9e8" opacity="0.55"/></svg>

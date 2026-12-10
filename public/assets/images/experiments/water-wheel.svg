@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="简易水车制作实验封面插画"><defs>
+      <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="rgba(100,185,232,0.2)"/><stop offset="1" stop-color="rgba(50,168,121,0.26)"/>
+      </linearGradient>
+      <radialGradient id="glow" cx="28%" cy="18%" r="85%">
+        <stop offset="0" stop-color="#ffffff" stop-opacity=".9"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+      </radialGradient>
+      <filter id="soft" x="-20%" y="-20%" width="140%" height="140%">
+        <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#26364a" flood-opacity=".16"/>
+      </filter>
+    </defs>
+    <rect width="800" height="500" fill="#fffdf7"/>
+    <rect width="800" height="500" fill="url(#bg)"/>
+    <rect width="800" height="500" fill="url(#glow)"/>
+    <circle cx="118" cy="118" r="120" fill="#64b9e8" opacity=".14"/>
+    <circle cx="672" cy="402" r="150" fill="#32a879" opacity=".16"/>
+    <ellipse cx="400" cy="440" rx="240" ry="30" fill="#26364a" opacity=".07"/>
+    <g transform="translate(2 6) rotate(-2 400 260)" filter="url(#soft)"><circle cx="400" cy="250" r="130" fill="none" stroke="#64b9e8" stroke-width="14"/>
+    <line x1="400" y1="250" x2="522" y2="250" stroke="#64b9e8" stroke-width="8"/><line x1="400" y1="250" x2="486.2670273047588" y2="336.2670273047588" stroke="#64b9e8" stroke-width="8"/><line x1="400" y1="250" x2="400" y2="372" stroke="#64b9e8" stroke-width="8"/><line x1="400" y1="250" x2="313.7329726952412" y2="336.2670273047588" stroke="#64b9e8" stroke-width="8"/><line x1="400" y1="250" x2="278" y2="250.00000000000003" stroke="#64b9e8" stroke-width="8"/><line x1="400" y1="250" x2="313.7329726952412" y2="163.73297269524122" stroke="#64b9e8" stroke-width="8"/><line x1="400" y1="250" x2="400" y2="128" stroke="#64b9e8" stroke-width="8"/><line x1="400" y1="250" x2="486.26702730475876" y2="163.7329726952412" stroke="#64b9e8" stroke-width="8"/>
+    <rect x="512" y="224" width="32" height="52" rx="6" fill="#32a879" transform="rotate(90 528 250)"/><rect x="474.5096679918781" y="314.5096679918781" width="32" height="52" rx="6" fill="#32a879" transform="rotate(135 490.5096679918781 340.5096679918781)"/><rect x="384" y="352" width="32" height="52" rx="6" fill="#32a879" transform="rotate(180 400 378)"/><rect x="293.4903320081219" y="314.5096679918781" width="32" height="52" rx="6" fill="#32a879" transform="rotate(225 309.4903320081219 340.5096679918781)"/><rect x="256" y="224.00000000000003" width="32" height="52" rx="6" fill="#32a879" transform="rotate(270 272 250.00000000000003)"/><rect x="293.49033200812187" y="133.49033200812192" width="32" height="52" rx="6" fill="#32a879" transform="rotate(315 309.49033200812187 159.49033200812192)"/><rect x="384" y="96" width="32" height="52" rx="6" fill="#32a879" transform="rotate(360 400 122)"/><rect x="474.5096679918781" y="133.4903320081219" width="32" height="52" rx="6" fill="#32a879" transform="rotate(405 490.5096679918781 159.4903320081219)"/>
+    <circle cx="400" cy="250" r="22" fill="#26364A"/>
+    <path d="M140 380 q80 -20 160 0" stroke="#32a879" stroke-width="8" fill="none" opacity=".6"/>
+    <circle cx="620" cy="330" r="12" fill="#32a879" opacity="0.5"/><circle cx="660" cy="300" r="8" fill="#32a879" opacity="0.5"/><circle cx="600" cy="280" r="6" fill="#32a879" opacity="0.5"/></g>
+    <path d="M98 96 L101.36 104.64 L110 108 L101.36 111.36 L98 120 L94.64 111.36 L86 108 L94.64 104.64 Z" fill="#64b9e8" opacity="0.55"/><path d="M652 144 L655.92 154.08 L666 158 L655.92 161.92 L652 172 L648.08 161.92 L638 158 L648.08 154.08 Z" fill="#32a879" opacity="0.55"/><path d="M128 355 L132.76 367.24 L145 372 L132.76 376.76 L128 389 L123.24 376.76 L111 372 L123.24 367.24 Z" fill="#64b9e8" opacity="0.55"/><path d="M702 351 L706.76 363.24 L719 368 L706.76 372.76 L702 385 L697.24 372.76 L685 368 L697.24 363.24 Z" fill="#32a879" opacity="0.55"/></svg>

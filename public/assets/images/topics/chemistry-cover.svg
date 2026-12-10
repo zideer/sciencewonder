@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="化学魔法实验室封面插画"><defs>
+      <linearGradient id="tbg" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="rgba(139,108,217,0.22)"/><stop offset="1" stop-color="rgba(98,71,176,0.3)"/>
+      </linearGradient>
+      <filter id="soft" x="-20%" y="-20%" width="140%" height="140%">
+        <feDropShadow dx="0" dy="12" stdDeviation="16" flood-color="#26364a" flood-opacity=".18"/>
+      </filter>
+    </defs>
+    <rect width="1200" height="675" fill="#fffdf7"/>
+    <rect width="1200" height="675" fill="url(#tbg)"/>
+    <circle cx="219" cy="120" r="190" fill="#8b6cd9" opacity=".18"/>
+    <circle cx="981" cy="560" r="230" fill="#6247b0" opacity=".16"/>
+    <ellipse cx="600" cy="604" rx="340" ry="40" fill="#26364a" opacity=".08"/>
+    <g transform="translate(200 60) scale(1)" filter="url(#soft)"><g transform="translate(400 250) scale(1.35)">
+    <path d="M-16 -110 h32 v58 l64 108 q10 22 -14 22 h-132 q-24 0 -14 -22 l64 -108 z" fill="#ffffff" opacity=".55"/>
+    <path d="M-42 20 l-26 44 q-8 14 10 14 h116 q18 0 10 -14 l-26 -44 z" fill="#8b6cd9" opacity=".9"/>
+    <path d="M-16 -110 h32 v58 l64 108 q10 22 -14 22 h-132 q-24 0 -14 -22 l64 -108 z" fill="none" stroke="#ffffff" stroke-width="7" stroke-linejoin="round"/>
+    <line x1="-20" y1="-110" x2="20" y2="-110" stroke="#ffffff" stroke-width="9" stroke-linecap="round"/>
+    <circle cx="-22" cy="46" r="9" fill="#ffffff" opacity="0.8"/><circle cx="2" cy="32" r="6" fill="#ffffff" opacity="0.8"/><circle cx="24" cy="50" r="7" fill="#ffffff" opacity="0.8"/><circle cx="-4" cy="62" r="5" fill="#ffffff" opacity="0.8"/>
+  </g><circle cx="330" cy="130" r="14" fill="#6247b0" opacity="0.7"/><circle cx="470" cy="110" r="10" fill="#6247b0" opacity="0.7"/><circle cx="500" cy="170" r="8" fill="#6247b0" opacity="0.7"/></g>
+    <path d="M149 96 L152.64 105.36 L162 109 L152.64 112.64 L149 122 L145.36 112.64 L136 109 L145.36 105.36 Z" fill="#8b6cd9" opacity="0.55"/><path d="M651 133 L655.48 144.52 L667 149 L655.48 153.48 L651 165 L646.52 153.48 L635 149 L646.52 144.52 Z" fill="#6247b0" opacity="0.55"/><path d="M129 354 L133.76 366.24 L146 371 L133.76 375.76 L129 388 L124.24 375.76 L112 371 L124.24 366.24 Z" fill="#8b6cd9" opacity="0.55"/><path d="M701 352 L705.76 364.24 L718 369 L705.76 373.76 L701 386 L696.24 373.76 L684 369 L696.24 364.24 Z" fill="#6247b0" opacity="0.55"/></svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="滑轮与省力实验封面插画"><defs>
+      <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="rgba(46,156,166,0.2)"/><stop offset="1" stop-color="rgba(100,185,232,0.26)"/>
+      </linearGradient>
+      <radialGradient id="glow" cx="28%" cy="18%" r="85%">
+        <stop offset="0" stop-color="#ffffff" stop-opacity=".9"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+      </radialGradient>
+      <filter id="soft" x="-20%" y="-20%" width="140%" height="140%">
+        <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#26364a" flood-opacity=".16"/>
+      </filter>
+    </defs>
+    <rect width="800" height="500" fill="#fffdf7"/>
+    <rect width="800" height="500" fill="url(#bg)"/>
+    <rect width="800" height="500" fill="url(#glow)"/>
+    <circle cx="158" cy="98" r="120" fill="#2e9ca6" opacity=".14"/>
+    <circle cx="692" cy="382" r="150" fill="#64b9e8" opacity=".16"/>
+    <ellipse cx="400" cy="440" rx="240" ry="30" fill="#26364a" opacity=".07"/>
+    <g transform="translate(-1 6) rotate(3 400 260)" filter="url(#soft)"><circle cx="470" cy="130" r="58" fill="#2e9ca6"/><circle cx="470" cy="130" r="16" fill="#fff"/>
+    <path d="M470 72 v40 M470 148 v40" stroke="#26364A" stroke-width="6" opacity=".4"/>
+    <path d="M412 130 h-140 v150" stroke="#64b9e8" stroke-width="8" fill="none" stroke-linecap="round"/>
+    <path d="M528 130 h60 v190" stroke="#64b9e8" stroke-width="8" fill="none" stroke-linecap="round"/>
+    <rect x="230" y="280" width="84" height="84" rx="14" fill="#2e9ca6"/>
+    <rect x="548" y="320" width="80" height="80" rx="14" fill="#4cbac4"/></g>
+    <path d="M138 112 L142.48 123.52 L154 128 L142.48 132.48 L138 144 L133.52 132.48 L122 128 L133.52 123.52 Z" fill="#2e9ca6" opacity="0.55"/><path d="M672 111 L676.76 123.24 L689 128 L676.76 132.76 L672 145 L667.24 132.76 L655 128 L667.24 123.24 Z" fill="#64b9e8" opacity="0.55"/><path d="M138 337 L142.2 347.8 L153 352 L142.2 356.2 L138 367 L133.8 356.2 L123 352 L133.8 347.8 Z" fill="#2e9ca6" opacity="0.55"/><path d="M682 361 L686.76 373.24 L699 378 L686.76 382.76 L682 395 L677.24 382.76 L665 378 L677.24 373.24 Z" fill="#64b9e8" opacity="0.55"/></svg>

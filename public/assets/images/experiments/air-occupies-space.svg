@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="空气占据空间实验封面插画"><defs>
+      <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="rgba(100,185,232,0.2)"/><stop offset="1" stop-color="rgba(255,214,90,0.26)"/>
+      </linearGradient>
+      <radialGradient id="glow" cx="28%" cy="18%" r="85%">
+        <stop offset="0" stop-color="#ffffff" stop-opacity=".9"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+      </radialGradient>
+      <filter id="soft" x="-20%" y="-20%" width="140%" height="140%">
+        <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#26364a" flood-opacity=".16"/>
+      </filter>
+    </defs>
+    <rect width="800" height="500" fill="#fffdf7"/>
+    <rect width="800" height="500" fill="url(#bg)"/>
+    <rect width="800" height="500" fill="url(#glow)"/>
+    <circle cx="146" cy="96" r="120" fill="#64b9e8" opacity=".14"/>
+    <circle cx="694" cy="404" r="150" fill="#ffd65a" opacity=".16"/>
+    <ellipse cx="400" cy="440" rx="240" ry="30" fill="#26364a" opacity=".07"/>
+    <g transform="translate(1 6) rotate(-2 400 260)" filter="url(#soft)"><g>
+    <path d="M300 150 h200 l-24 190 q-2 14 -16 14 h-120 q-14 0 -16 -14 z" fill="#ffffff" opacity=".85" stroke="#ffffff" stroke-width="4"/>
+    <path d="M306 160 h188 l-14.000000000000002 98.8 h-172 z" fill="#64b9e8" opacity=".85"/>
+  </g>
+    <ellipse cx="400" cy="168" rx="94" ry="18" fill="#ffd65a" opacity=".55"/>
+    <circle cx="350" cy="220" r="8" fill="#ffffff" opacity="0.75"/><circle cx="420" cy="240" r="6" fill="#ffffff" opacity="0.75"/><circle cx="450" cy="300" r="5" fill="#ffffff" opacity="0.75"/>
+    <circle cx="520" cy="330" r="26" fill="#ffd65a" opacity=".5"/></g>
+    <path d="M126 96 L128.8 103.2 L136 106 L128.8 108.8 L126 116 L123.2 108.8 L116 106 L123.2 103.2 Z" fill="#64b9e8" opacity="0.55"/><path d="M674 124 L677.36 132.64 L686 136 L677.36 139.36 L674 148 L670.64 139.36 L662 136 L670.64 132.64 Z" fill="#ffd65a" opacity="0.55"/><path d="M136 360 L139.92 370.08 L150 374 L139.92 377.92 L136 388 L132.08 377.92 L122 374 L132.08 370.08 Z" fill="#64b9e8" opacity="0.55"/><path d="M704 365 L707.08 372.92 L715 376 L707.08 379.08 L704 387 L700.92 379.08 L693 376 L700.92 372.92 Z" fill="#ffd65a" opacity="0.55"/></svg>

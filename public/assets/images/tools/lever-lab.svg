@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="杠杆平衡实验室插画：支点、力臂与两侧重物"><defs>
+      <linearGradient id="fbg" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="rgba(255,214,90,0.14)"/><stop offset="1" stop-color="rgba(50,168,121,0.2)"/>
+      </linearGradient>
+      <filter id="fsoft" x="-20%" y="-20%" width="140%" height="140%">
+        <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#26364a" flood-opacity=".15"/>
+      </filter>
+    </defs>
+    <rect width="800" height="500" fill="#fffdf7"/>
+    <rect width="800" height="500" fill="url(#fbg)"/>
+    <circle cx="96" cy="90" r="120" fill="#ffd65a" opacity=".14"/>
+    <circle cx="720" cy="420" r="150" fill="#32a879" opacity=".13"/>
+    <g filter="url(#fsoft)"><polygon points="400,296 330,400 470,400" fill="#32a879"/>
+    <rect x="130" y="276" width="540" height="28" rx="14" fill="#ffd65a" transform="rotate(-5 400 290)"/>
+    <rect x="238" y="182" width="82" height="82" rx="14" fill="#32a879"/>
+    <rect x="530" y="208" width="98" height="98" rx="16" fill="#52c899"/>
+    <circle cx="400" cy="290" r="12" fill="#26364A"/>
+    <line x1="280" y1="356" x2="400" y2="356" stroke="#26364A" stroke-width="3" stroke-dasharray="8 8" opacity=".38"/>
+    <line x1="400" y1="388" x2="578" y2="388" stroke="#26364A" stroke-width="3" stroke-dasharray="8 8" opacity=".38"/>
+    <text x="322" y="348" font-size="22" font-style="italic" fill="#26364A" opacity=".6" font-family="'Nunito','PingFang SC','Microsoft YaHei',sans-serif">L1</text>
+    <text x="474" y="380" font-size="22" font-style="italic" fill="#26364A" opacity=".6" font-family="'Nunito','PingFang SC','Microsoft YaHei',sans-serif">L2</text>
+    <text x="400" y="462" text-anchor="middle" font-size="23" fill="#26364A" opacity=".55" font-family="'Nunito','PingFang SC','Microsoft YaHei',sans-serif">M = F × L</text>
+    <path d="M160 134 L163.92 144.08 L174 148 L163.92 151.92 L160 162 L156.08 151.92 L146 148 L156.08 144.08 Z" fill="#32a879" opacity="1"/></g></svg>

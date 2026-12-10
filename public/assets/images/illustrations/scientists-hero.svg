@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="科学家故事插画：望远镜、显微镜与手稿"><defs>
+      <linearGradient id="fbg" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="rgba(232,137,74,0.14)"/><stop offset="1" stop-color="rgba(58,143,209,0.2)"/>
+      </linearGradient>
+      <filter id="fsoft" x="-20%" y="-20%" width="140%" height="140%">
+        <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#26364a" flood-opacity=".15"/>
+      </filter>
+    </defs>
+    <rect width="800" height="600" fill="#fffdf7"/>
+    <rect width="800" height="600" fill="url(#fbg)"/>
+    <circle cx="96" cy="108" r="144" fill="#e8894a" opacity=".14"/>
+    <circle cx="720" cy="504" r="180" fill="#3a8fd1" opacity=".13"/>
+    <g filter="url(#fsoft)"><g transform="rotate(-32 268 250)">
+      <rect x="118" y="214" width="300" height="72" rx="36" fill="#e8894a"/>
+      <rect x="118" y="214" width="66" height="72" rx="33" fill="#bd6224"/>
+      <rect x="372" y="214" width="42" height="72" rx="21" fill="#fff3c4"/>
+      <circle cx="170" cy="250" r="10" fill="#ffffff" opacity=".5"/>
+    </g>
+    <path d="M262 356 L204 486 M262 356 L322 486 M262 356 L262 486" stroke="#9c7312" stroke-width="9" stroke-linecap="round"/>
+    <g transform="translate(586 306)">
+      <rect x="-70" y="142" width="140" height="26" rx="13" fill="#43566e"/>
+      <rect x="-14" y="18" width="28" height="124" rx="12" fill="#43566e"/>
+      <path d="M-14 60 q-52 12 -58 74" fill="none" stroke="#43566e" stroke-width="22" stroke-linecap="round"/>
+      <rect x="-30" y="-6" width="60" height="34" rx="14" fill="#26364a"/>
+      <rect x="-34" y="92" width="68" height="16" rx="8" fill="#64b9e8"/>
+      <circle cx="-60" cy="150" r="12" fill="#ffd65a"/>
+    </g>
+    <g transform="translate(340 420) rotate(-5)">
+      <rect x="0" y="0" width="210" height="140" rx="16" fill="#ffffff" stroke="#d8d0c0" stroke-width="4"/>
+      <rect x="0" y="0" width="24" height="140" rx="12" fill="#ffd65a"/>
+      <line x1="44" y1="34" x2="164" y2="34" stroke="#6b7f96" stroke-width="4" opacity=".35" stroke-linecap="round"/><line x1="44" y1="62" x2="128" y2="62" stroke="#6b7f96" stroke-width="4" opacity=".35" stroke-linecap="round"/><line x1="44" y1="90" x2="164" y2="90" stroke="#6b7f96" stroke-width="4" opacity=".35" stroke-linecap="round"/><line x1="44" y1="118" x2="128" y2="118" stroke="#6b7f96" stroke-width="4" opacity=".35" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(120 150)">
+      <circle r="62" fill="none" stroke="#3a8fd1" stroke-width="6" opacity=".8"/>
+      <ellipse rx="62" ry="24" fill="none" stroke="#3a8fd1" stroke-width="5" opacity=".6" transform="rotate(-24)"/>
+      <ellipse rx="62" ry="24" fill="none" stroke="#3a8fd1" stroke-width="5" opacity=".6" transform="rotate(38)"/>
+      <circle r="9" fill="#e8894a"/>
+    </g>
+    <path d="M566 214 l14 -34 l14 34 z" fill="#ffd65a"/>
+    <path d="M688 456 L691.36 464.64 L700 468 L691.36 471.36 L688 480 L684.64 471.36 L676 468 L684.64 464.64 Z" fill="#3a8fd1" opacity="1"/><path d="M712 82 L715.92 92.08 L726 96 L715.92 99.92 L712 110 L708.08 99.92 L698 96 L708.08 92.08 Z" fill="#e8894a" opacity="1"/><path d="M456 110 L458.8 117.2 L466 120 L458.8 122.8 L456 130 L453.2 122.8 L446 120 L453.2 117.2 Z" fill="#3a8fd1" opacity="1"/></g></svg>

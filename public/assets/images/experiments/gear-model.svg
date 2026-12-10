@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="齿轮传动实验实验封面插画"><defs>
+      <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="rgba(46,156,166,0.2)"/><stop offset="1" stop-color="rgba(255,214,90,0.26)"/>
+      </linearGradient>
+      <radialGradient id="glow" cx="28%" cy="18%" r="85%">
+        <stop offset="0" stop-color="#ffffff" stop-opacity=".9"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+      </radialGradient>
+      <filter id="soft" x="-20%" y="-20%" width="140%" height="140%">
+        <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#26364a" flood-opacity=".16"/>
+      </filter>
+    </defs>
+    <rect width="800" height="500" fill="#fffdf7"/>
+    <rect width="800" height="500" fill="url(#bg)"/>
+    <rect width="800" height="500" fill="url(#glow)"/>
+    <circle cx="162" cy="122" r="120" fill="#2e9ca6" opacity=".14"/>
+    <circle cx="668" cy="418" r="150" fill="#ffd65a" opacity=".16"/>
+    <ellipse cx="400" cy="440" rx="240" ry="30" fill="#26364a" opacity=".07"/>
+    <g transform="translate(1 6) rotate(0 400 260)" filter="url(#soft)"><path d="M407.5 251.0 L430.0 260.0 L421.4 270.6 L405.3 280.2 L401.6 291.0 L416.6 310.0 L403.9 314.9 L385.2 315.2 L376.5 322.6 L380.0 346.6 L366.5 344.4 L350.2 335.3 L339.0 337.5 L330.0 360.0 L319.4 351.4 L309.8 335.3 L299.0 331.6 L280.0 346.6 L275.1 333.9 L274.8 315.2 L267.4 306.5 L243.4 310.0 L245.6 296.5 L254.7 280.2 L252.5 269.0 L230.0 260.0 L238.6 249.4 L254.7 239.8 L258.4 229.0 L243.4 210.0 L256.1 205.1 L274.8 204.8 L283.5 197.4 L280.0 173.4 L293.5 175.6 L309.8 184.7 L321.0 182.5 L330.0 160.0 L340.6 168.6 L350.2 184.7 L361.0 188.4 L380.0 173.4 L384.9 186.1 L385.2 204.8 L392.6 213.5 L416.6 210.0 L414.4 223.5 L405.3 239.8 Z" fill="#2e9ca6" stroke="#16848e" stroke-width="4"/><circle cx="330" cy="260" r="30" fill="#ffffff"/><path d="M555.6 312.3 L572.0 320.0 L565.6 329.1 L553.4 337.4 L549.5 346.4 L558.2 362.3 L547.7 365.9 L533.0 365.4 L524.5 370.5 L522.2 388.5 L511.6 385.2 L500.0 376.2 L490.2 375.3 L477.8 388.5 L471.0 379.6 L467.0 365.4 L459.5 359.0 L441.8 362.3 L441.6 351.2 L446.6 337.4 L444.4 327.7 L428.0 320.0 L434.4 310.9 L446.6 302.6 L450.5 293.6 L441.8 277.7 L452.3 274.1 L467.0 274.6 L475.5 269.5 L477.8 251.5 L488.4 254.8 L500.0 263.8 L509.8 264.7 L522.2 251.5 L529.0 260.4 L533.0 274.6 L540.5 281.0 L558.2 277.7 L558.4 288.8 L553.4 302.6 Z" fill="#ffd65a" stroke="#e7be42" stroke-width="4"/><circle cx="500" cy="320" r="21.599999999999998" fill="#ffffff"/>
+    <circle cx="330" cy="260" r="18" fill="#56c4ce"/>
+    <circle cx="500" cy="320" r="14" fill="#fffe82"/></g>
+    <path d="M142 80 L145.36 88.64 L154 92 L145.36 95.36 L142 104 L138.64 95.36 L130 92 L138.64 88.64 Z" fill="#2e9ca6" opacity="0.55"/><path d="M648 108 L651.92 118.08 L662 122 L651.92 125.92 L648 136 L644.08 125.92 L634 122 L644.08 118.08 Z" fill="#ffd65a" opacity="0.55"/><path d="M132 371 L136.76 383.24 L149 388 L136.76 392.76 L132 405 L127.24 392.76 L115 388 L127.24 383.24 Z" fill="#2e9ca6" opacity="0.55"/><path d="M718 355 L722.76 367.24 L735 372 L722.76 376.76 L718 389 L713.24 376.76 L701 372 L713.24 367.24 Z" fill="#ffd65a" opacity="0.55"/></svg>

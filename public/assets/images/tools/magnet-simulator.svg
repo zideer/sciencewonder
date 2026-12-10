@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="磁场探索模拟器插画：条形磁铁周围的磁场线与小磁针"><defs>
+      <linearGradient id="fbg" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="rgba(255,138,138,0.14)"/><stop offset="1" stop-color="rgba(58,143,209,0.2)"/>
+      </linearGradient>
+      <filter id="fsoft" x="-20%" y="-20%" width="140%" height="140%">
+        <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#26364a" flood-opacity=".15"/>
+      </filter>
+    </defs>
+    <rect width="800" height="500" fill="#fffdf7"/>
+    <rect width="800" height="500" fill="url(#fbg)"/>
+    <circle cx="96" cy="90" r="120" fill="#ff8a8a" opacity=".14"/>
+    <circle cx="720" cy="420" r="150" fill="#3a8fd1" opacity=".13"/>
+    <g filter="url(#fsoft)"><g transform="rotate(-14 400 250)">
+    <path d="M300 210 C300 96 500 96 500 210" fill="none" stroke="#ff8a8a" stroke-width="5" opacity="0.55"/><path d="M280 210 C280 42 520 42 520 210" fill="none" stroke="#ff8a8a" stroke-width="5" opacity="0.42000000000000004"/><path d="M260 210 C260 -12 540 -12 540 210" fill="none" stroke="#ff8a8a" stroke-width="5" opacity="0.29000000000000004"/>
+    <path d="M300 294 C300 408 500 408 500 294" fill="none" stroke="#3a8fd1" stroke-width="5" opacity="0.5"/><path d="M280 294 C280 462 520 462 520 294" fill="none" stroke="#3a8fd1" stroke-width="5" opacity="0.37"/><path d="M260 294 C260 516 540 516 540 294" fill="none" stroke="#3a8fd1" stroke-width="5" opacity="0.24"/>
+    <rect x="238" y="206" width="326" height="92" rx="22" fill="#ff8a8a"/>
+    <rect x="404" y="206" width="160" height="92" rx="22" fill="#3a8fd1"/>
+    <rect x="404" y="206" width="64" height="92" fill="#3a8fd1"/>
+    <text x="306" y="266" text-anchor="middle" font-size="40" font-weight="900" fill="#ffffff" font-family="'Nunito','PingFang SC','Microsoft YaHei',sans-serif">N</text>
+    <text x="494" y="266" text-anchor="middle" font-size="40" font-weight="900" fill="#ffffff" font-family="'Nunito','PingFang SC','Microsoft YaHei',sans-serif">S</text>
+    <rect x="238" y="206" width="326" height="92" rx="22" fill="none" stroke="#ffffff" stroke-width="4" opacity=".45"/>
+  </g>
+  <g transform="translate(654 384)">
+    <circle r="48" fill="#ffffff" stroke="#3a8fd1" stroke-width="6"/>
+    <circle r="40" fill="#f6fbff"/>
+    <path d="M0 -30 L12 0 L0 30 L-12 0 Z" fill="#ff8a8a"/>
+    <circle r="7" fill="#26364A"/>
+    <text x="0" y="-32" text-anchor="middle" font-size="16" font-weight="900" fill="#26364A" font-family="'Nunito','PingFang SC','Microsoft YaHei',sans-serif">N</text>
+  </g>
+  <path d="M688 102 L692.48 113.52 L704 118 L692.48 122.48 L688 134 L683.52 122.48 L672 118 L683.52 113.52 Z" fill="#3a8fd1" opacity="1"/><path d="M128 370 L131.36 378.64 L140 382 L131.36 385.36 L128 394 L124.64 385.36 L116 382 L124.64 378.64 Z" fill="#ff8a8a" opacity="1"/></g></svg>

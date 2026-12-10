@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="为什么天空是蓝色的插画：阳光穿过大气，蓝光被空气分子散射"><defs>
+      <linearGradient id="fbg" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="rgba(58,143,209,0.14)"/><stop offset="1" stop-color="rgba(255,156,85,0.2)"/>
+      </linearGradient>
+      <filter id="fsoft" x="-20%" y="-20%" width="140%" height="140%">
+        <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#26364a" flood-opacity=".15"/>
+      </filter>
+    </defs>
+    <rect width="800" height="500" fill="#fffdf7"/>
+    <rect width="800" height="500" fill="url(#fbg)"/>
+    <circle cx="96" cy="90" r="120" fill="#3a8fd1" opacity=".14"/>
+    <circle cx="720" cy="420" r="150" fill="#ff9c55" opacity=".13"/>
+    <g filter="url(#fsoft)"><defs>
+      <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#8cc8ee"/><stop offset="1" stop-color="#d6ecfb"/>
+      </linearGradient>
+    </defs>
+    <rect width="800" height="500" fill="url(#sky)"/>
+    <path d="M0 372 q130 -74 250 -8 q120 66 240 -18 q120 -84 310 26 v128 H0 z" fill="#a9d8bb"/>
+    <path d="M0 420 q150 -40 300 6 q150 46 300 -6 q100 -34 200 10 v70 H0 z" fill="#7cc79a"/>
+    <circle cx="648" cy="96" r="48" fill="#ffd65a"/>
+    <line x1="708.0" y1="96.0" x2="728.0" y2="96.0" stroke="#ffd65a" stroke-width="8" stroke-linecap="round" opacity=".8"/><line x1="690.4" y1="138.4" x2="704.6" y2="152.6" stroke="#ffd65a" stroke-width="8" stroke-linecap="round" opacity=".8"/><line x1="648.0" y1="156.0" x2="648.0" y2="176.0" stroke="#ffd65a" stroke-width="8" stroke-linecap="round" opacity=".8"/><line x1="605.6" y1="138.4" x2="591.4" y2="152.6" stroke="#ffd65a" stroke-width="8" stroke-linecap="round" opacity=".8"/><line x1="588.0" y1="96.0" x2="568.0" y2="96.0" stroke="#ffd65a" stroke-width="8" stroke-linecap="round" opacity=".8"/><line x1="605.6" y1="53.6" x2="591.4" y2="39.4" stroke="#ffd65a" stroke-width="8" stroke-linecap="round" opacity=".8"/><line x1="648.0" y1="36.0" x2="648.0" y2="16.0" stroke="#ffd65a" stroke-width="8" stroke-linecap="round" opacity=".8"/><line x1="690.4" y1="53.6" x2="704.6" y2="39.4" stroke="#ffd65a" stroke-width="8" stroke-linecap="round" opacity=".8"/>
+    <g opacity=".85"><circle cx="240" cy="118" r="12" fill="#5aa6d6"/><circle cx="258" cy="130" r="8" fill="#5aa6d6"/>
+        <line x1="260.0" y1="118.0" x2="276.0" y2="118.0" stroke="#3d7fc4" stroke-width="3" opacity=".55"/><line x1="250.0" y1="135.3" x2="258.0" y2="149.2" stroke="#3d7fc4" stroke-width="3" opacity=".55"/><line x1="230.0" y1="135.3" x2="222.0" y2="149.2" stroke="#3d7fc4" stroke-width="3" opacity=".55"/><line x1="220.0" y1="118.0" x2="204.0" y2="118.0" stroke="#3d7fc4" stroke-width="3" opacity=".55"/><line x1="230.0" y1="100.7" x2="222.0" y2="86.8" stroke="#3d7fc4" stroke-width="3" opacity=".55"/><line x1="250.0" y1="100.7" x2="258.0" y2="86.8" stroke="#3d7fc4" stroke-width="3" opacity=".55"/></g><g opacity=".85"><circle cx="400" cy="176" r="12" fill="#5aa6d6"/><circle cx="418" cy="188" r="8" fill="#5aa6d6"/>
+        <line x1="420.0" y1="176.0" x2="436.0" y2="176.0" stroke="#3d7fc4" stroke-width="3" opacity=".55"/><line x1="410.0" y1="193.3" x2="418.0" y2="207.2" stroke="#3d7fc4" stroke-width="3" opacity=".55"/><line x1="390.0" y1="193.3" x2="382.0" y2="207.2" stroke="#3d7fc4" stroke-width="3" opacity=".55"/><line x1="380.0" y1="176.0" x2="364.0" y2="176.0" stroke="#3d7fc4" stroke-width="3" opacity=".55"/><line x1="390.0" y1="158.7" x2="382.0" y2="144.8" stroke="#3d7fc4" stroke-width="3" opacity=".55"/><line x1="410.0" y1="158.7" x2="418.0" y2="144.8" stroke="#3d7fc4" stroke-width="3" opacity=".55"/></g><g opacity=".85"><circle cx="520" cy="96" r="12" fill="#5aa6d6"/><circle cx="538" cy="108" r="8" fill="#5aa6d6"/>
+        <line x1="540.0" y1="96.0" x2="556.0" y2="96.0" stroke="#3d7fc4" stroke-width="3" opacity=".55"/><line x1="530.0" y1="113.3" x2="538.0" y2="127.2" stroke="#3d7fc4" stroke-width="3" opacity=".55"/><line x1="510.0" y1="113.3" x2="502.0" y2="127.2" stroke="#3d7fc4" stroke-width="3" opacity=".55"/><line x1="500.0" y1="96.0" x2="484.0" y2="96.0" stroke="#3d7fc4" stroke-width="3" opacity=".55"/><line x1="510.0" y1="78.7" x2="502.0" y2="64.8" stroke="#3d7fc4" stroke-width="3" opacity=".55"/><line x1="530.0" y1="78.7" x2="538.0" y2="64.8" stroke="#3d7fc4" stroke-width="3" opacity=".55"/></g><g opacity=".85"><circle cx="330" cy="246" r="12" fill="#5aa6d6"/><circle cx="348" cy="258" r="8" fill="#5aa6d6"/>
+        <line x1="350.0" y1="246.0" x2="366.0" y2="246.0" stroke="#3d7fc4" stroke-width="3" opacity=".55"/><line x1="340.0" y1="263.3" x2="348.0" y2="277.2" stroke="#3d7fc4" stroke-width="3" opacity=".55"/><line x1="320.0" y1="263.3" x2="312.0" y2="277.2" stroke="#3d7fc4" stroke-width="3" opacity=".55"/><line x1="310.0" y1="246.0" x2="294.0" y2="246.0" stroke="#3d7fc4" stroke-width="3" opacity=".55"/><line x1="320.0" y1="228.7" x2="312.0" y2="214.8" stroke="#3d7fc4" stroke-width="3" opacity=".55"/><line x1="340.0" y1="228.7" x2="348.0" y2="214.8" stroke="#3d7fc4" stroke-width="3" opacity=".55"/></g>
+    <line x1="600" y1="140" x2="300" y2="392" stroke="#ff9c55" stroke-width="10" opacity=".55" stroke-linecap="round"/>
+    <line x1="596" y1="148" x2="316" y2="378" stroke="#ffd65a" stroke-width="4" opacity=".7"/>
+    <g transform="translate(236 402)">
+      <path d="M-74 0 q74 -64 148 0 q-74 64 -148 0 z" fill="#ffffff" stroke="#26364a" stroke-width="5"/>
+      <circle r="26" fill="#3d7fc4"/><circle r="12" fill="#26364a"/>
+    </g>
+    <path d="M120 58 L123.36 66.64 L132 70 L123.36 73.36 L120 82 L116.64 73.36 L108 70 L116.64 66.64 Z" fill="#ffffff" opacity="0.8"/></g></svg>

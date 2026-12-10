@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="材料隔热实验实验封面插画"><defs>
+      <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="rgba(255,156,85,0.2)"/><stop offset="1" stop-color="rgba(100,185,232,0.26)"/>
+      </linearGradient>
+      <radialGradient id="glow" cx="28%" cy="18%" r="85%">
+        <stop offset="0" stop-color="#ffffff" stop-opacity=".9"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+      </radialGradient>
+      <filter id="soft" x="-20%" y="-20%" width="140%" height="140%">
+        <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#26364a" flood-opacity=".16"/>
+      </filter>
+    </defs>
+    <rect width="800" height="500" fill="#fffdf7"/>
+    <rect width="800" height="500" fill="url(#bg)"/>
+    <rect width="800" height="500" fill="url(#glow)"/>
+    <circle cx="136" cy="86" r="120" fill="#ff9c55" opacity=".14"/>
+    <circle cx="704" cy="394" r="150" fill="#64b9e8" opacity=".16"/>
+    <ellipse cx="400" cy="440" rx="240" ry="30" fill="#26364a" opacity=".07"/>
+    <g transform="translate(-2 6) rotate(2 400 260)" filter="url(#soft)"><g>
+    <path d="M250 180 h140 l-16.8 133 q-2 14 -16 14 h-84 q-14 0 -16 -14 z" fill="#ffffff" opacity=".85" stroke="#ffffff" stroke-width="4"/>
+    <path d="M256 190 h128 l-9.8 69.16 h-120.39999999999999 z" fill="#ff9c55" opacity=".85"/>
+  </g><g>
+    <path d="M430 180 h140 l-16.8 133 q-2 14 -16 14 h-84 q-14 0 -16 -14 z" fill="#ffffff" opacity=".85" stroke="#ffffff" stroke-width="4"/>
+    <path d="M436 190 h128 l-9.8 69.16 h-120.39999999999999 z" fill="#64b9e8" opacity=".85"/>
+  </g>
+    <rect x="264" y="150" width="116" height="26" rx="13" fill="#ffc47d"/>
+    <rect x="444" y="150" width="116" height="26" rx="13" fill="#8ce1ff"/>
+    <path d="M320 330 h20 M500 330 h20" stroke="#26364A" stroke-width="6" stroke-linecap="round" opacity=".4"/></g>
+    <path d="M116 104 L119.36 112.64 L128 116 L119.36 119.36 L116 128 L112.64 119.36 L104 116 L112.64 112.64 Z" fill="#ff9c55" opacity="0.55"/><path d="M684 142 L687.92 152.08 L698 156 L687.92 159.92 L684 170 L680.08 159.92 L670 156 L680.08 152.08 Z" fill="#64b9e8" opacity="0.55"/><path d="M126 347 L130.76 359.24 L143 364 L130.76 368.76 L126 381 L121.24 368.76 L109 364 L121.24 359.24 Z" fill="#ff9c55" opacity="0.55"/><path d="M694 353 L697.64 362.36 L707 366 L697.64 369.64 L694 379 L690.36 369.64 L681 366 L690.36 362.36 Z" fill="#64b9e8" opacity="0.55"/></svg>

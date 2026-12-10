@@ -1,0 +1,5 @@
+# ScienceWonder · 奇妙科学探索馆
+User-agent: *
+Allow: /
+
+Sitemap: https://zideer.github.io/sciencewonder/sitemap.xml
