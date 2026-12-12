@@ -14,7 +14,6 @@ export const SITE = {
   slogan: '每一个为什么，都是一次科学探索。',
   sloganEn: 'Ask Why. Explore How. Discover Wonder.',
   origin: 'https://zideer.github.io/sciencewonder/',
-  repo: 'https://github.com/zideer/sciencewonder',
   desc:
     '奇妙科学探索馆是面向中国小学 1—6 年级学生的科学探索网站：68 个家庭可做的科学实验、八大科学专题、六大互动模拟器，还有科学原理文章、科学家故事与闯关挑战。',
   heroImage: '/assets/images/hero/hero-lab.svg',
@@ -272,7 +271,6 @@ export function footer() {
             <li><a href="${url('for-parents/')}">家长与教师指南</a></li>
             <li><a href="${url('about/#safety')}">实验安全声明</a></li>
             <li><a href="${url('about/#accuracy')}">科学准确性说明</a></li>
-            <li><a href="${SITE.repo}" rel="noopener">GitHub 仓库</a></li>
           </ul>
         </div>
       </div>
